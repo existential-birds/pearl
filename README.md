@@ -1,6 +1,9 @@
 # Pearl
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/existential-birds/pearl)
+<p align="center">
+  <a href="https://github.com/existential-birds/pearl/tags"><img alt="Latest version" src="https://img.shields.io/github/v/tag/existential-birds/pearl?sort=semver&amp;label=Version&amp;color=FFD64D&amp;style=for-the-badge&amp;logo=github&amp;logoColor=FFD64D&amp;labelColor=16132B"></a>
+  <a href="https://github.com/existential-birds/pearl/blob/main/LICENSE"><img alt="Apache 2.0 license" src="https://img.shields.io/badge/License-Apache_2.0-E39DFD?style=for-the-badge&amp;logo=apache&amp;logoColor=E39DFD&amp;labelColor=16132B"></a>
+</p>
 
 <img width="1421" height="989" alt="pearl_qa" src="https://github.com/user-attachments/assets/d3a7730c-f1d2-43f6-8908-e38fd6d3db65" />
 
